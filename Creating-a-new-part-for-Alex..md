@@ -6,7 +6,13 @@
 
 ## Details
 * Create simple stl for wireframe (using FreeCad or OpenScad, etc)
-  * sub bullet
+If the part cannot be represented by and existing wireframe (Cube, Prism, Gusset), you will need to create one.  Make the wireframe as
+simple as possible (less than 50 vertices) to speed rendering.  Here are the reuquirements
+  * Scaled to fit into the unit cube.  This allows the same wireframe to be used for multple models.
+  * Less than 50 vertices
+  * Bottom flush with X-Y plane
+  * centered about the Z-Axis
+    * OpenScad example: translate([-.5, -.5, 0]) cube(1);
 * Create or download detailed stl for OpenScad rendering
 * Start Alex and select Part->Add new parts, fill out form, validate, commit, close
 * Part->Part lookup, "select" new part!
