@@ -13,7 +13,6 @@ simple as possible (less than 50 vertices) to speed rendering.  Here are the reu
   * Bottom flush with X-Y plane
   * Centered about the Z-Axis
     * OpenScad example: `translate([-.5, -.5, 0]) cube(1);`
-
 * Create or download detailed stl for OpenScad rendering.  The rerquirements for the detailed stl file are similar to the wireframe
  except for
   * Unlimited number of vertices.
@@ -24,3 +23,11 @@ simple as possible (less than 50 vertices) to speed rendering.  Here are the reu
   * validate
   * commit, close
 * Part->Part lookup, "select" new part!
+
+![NewPart_1](https://github.com/wyolum/Alex/blob/main/images/NewPart_1.png?raw=true)
+![NewPart_2](https://github.com/wyolum/Alex/blob/main/images/NewPart_2.png?raw=true)
+![NewPart_3](https://github.com/wyolum/Alex/blob/main/images/NewPart_3.png?raw=true)
+![NewPart_4](https://github.com/wyolum/Alex/blob/main/images/NewPart_4.png?raw=true)
+![NewPart_5](https://github.com/wyolum/Alex/blob/main/images/NewPart_5.png?raw=true)
+![NewPart_6](https://github.com/wyolum/Alex/blob/main/images/NewPart_6.png?raw=true)
+
