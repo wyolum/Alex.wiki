@@ -16,8 +16,8 @@ simple as possible (less than 50 vertices) to speed rendering.  Here are the reu
 
 * Create or download detailed stl for OpenScad rendering.  The rerquirements for the detailed stl file are similar to the wireframe
  except for
-  1. unlimited number of vertices.
-  2. Can extend beyond the unit cube, but the main body should still be bounded by the unit cube.   
+  * Unlimited number of vertices.
+  * Can extend beyond the unit cube, but the main body should still be bounded by the unit cube.   
 
 * Start Alex and select Part->Add new parts
   * fill out form
